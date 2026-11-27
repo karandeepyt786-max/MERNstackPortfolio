@@ -32,7 +32,7 @@ export const projects: Project[] = [
     tags: ['React', 'Node.js', 'Express', 'MongoDB', 'Tailwind', 'JWT Auth', 'Razorpay'],
     year: '2026',
     github: 'https://github.com/karandeepyt786-max',
-    live: 'https://e-commerce-ten-pi-22.vercel.app/',
+    live: 'https://e-commerce-frontend1-db8c.vercel.app/',
     featured: true,
     architecture: {
       frontend: ['React.js (Vite)', 'Tailwind CSS', 'Redux Toolkit State', 'Framer Motion'],
